@@ -1,4 +1,3 @@
-
 # Language Loop
 
 **Get better at a language while talking about everything else.**
@@ -38,7 +37,17 @@ Discover useful expressions from the substantive answer, with explanations tailo
 
 ### 4. Active recall
 
-When previous learning material is available, turn expressions from earlier conversations into contextual exercises that help you retrieve and use them independently.
+When previous learning material is available, turn expressions from earlier conversations into a separate, light next-day review that helps you retrieve and use them independently.
+
+**Default daily review: 10 expressions, 10–15 minutes including feedback.**
+
+- **Retrieve (5):** recall expressions from meaning cues.
+- **Apply (3):** complete sentences in relevant contexts.
+- **Rephrase (2):** express previous thoughts more naturally in your own words.
+
+Earlier difficult expressions count towards the ten. Each item is tested once; valid alternatives and likely dictation errors are considered. Model answers are kept separate until you attempt the review, and feedback comes in one consolidated response. There is no compulsory second round.
+
+The format and quantity are configurable. During ordinary conversation, Language Loop can also recognise independent use of previously encountered vocabulary when reliable records are available.
 
 ## Getting started
 
@@ -51,17 +60,17 @@ For assistants without Agent Skills support, the conversational instructions can
 
 ## Current status
 
-**Version 0.1 — Early prototype**
+**Version 0.3 — Draft for the next release**
 
-The conversational coaching instructions are available for initial testing. Reviews can be requested manually when earlier conversation material is accessible.
+This revision focuses on lower-friction daily practice and recognising genuine vocabulary activation. The instructions are ready for further testing; installation and learning outcomes have not been independently validated. Reviews can be requested manually when earlier conversation material is accessible.
 
 Automatic scheduling, persistent vocabulary tracking and cross-conversation retrieval are not included in the standalone skill.
 
 ## Roadmap
 
-- [ ] Refine the conversational feedback system
-- [ ] Add configurable learner profiles
-- [ ] Develop contextual vocabulary review exercises
+- [x] Refine the conversational feedback system
+- [x] Add configurable learner profiles
+- [x] Design lightweight contextual vocabulary review exercises
 - [ ] Add realistic demonstrations
 - [ ] Test with intermediate-to-advanced learners
 
