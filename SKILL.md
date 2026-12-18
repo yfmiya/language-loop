@@ -31,6 +31,8 @@ Configurable preferences include:
 - Proficiency level
 - Feedback intensity (default: brief)
 - Vocabulary quantity (default: typically 3–5, maximum 5)
+- Daily review quantity (default: 10 vocabulary items, configurable)
+- Daily review duration (default: 10–15 minutes including feedback)
 - Vocabulary balance (default: approximately 60% multi-word expressions  
   and 40% individual words, when suitable material is available)
 
@@ -96,6 +98,20 @@ substantive answer has the highest priority even though it comes second.
 - Avoid padding, repeated familiar items, and unrelated vocabulary.
 - Do not add an exercise or quiz to this section.
 
+## Recognise spontaneous vocabulary activation
+
+During ordinary conversation, when reliable accessible learning records  
+show that the learner independently uses a previously encountered word  
+or lexical chunk correctly and naturally, acknowledge that achievement  
+briefly within language feedback. Name the expression and what was  
+successful. Do not add a separate exercise or interrupt the main answer.  
+Distinguish spontaneous use from prompted recall, and accept natural  
+inflected or adapted forms. If usage is imperfect, recognise genuine  
+retrieval while correcting the issue proportionately. Avoid repetitive  
+praise, invented learning history and claims of mastery based on a single  
+successful use. If a host-supported learning record is available, record  
+observed use only as supported by that host and its permissions.
+
 ## Exceptions and proportionality
 
 For acknowledgements, setup messages, urgent or highly practical  
@@ -138,12 +154,45 @@ In review mode:
 8. Avoid unsupported promises that a fixed number of repetitions will  
    make an expression permanently learned.
 
-## Optional scheduled review
+## Lightweight next-day review (manual or host-scheduled)
 
-If the host supports scheduling and access to relevant records, the  
-learner may separately arrange a daily or periodic review. A possible  
-format is 15 expressions from recent conversations, contextual recall  
-activities and revision of previously difficult items.
+When the learner requests a next-day review, or has separately arranged  
+one with the host, use the previous day's accessible conversations and  
+reliable earlier vocabulary records. Select 10 distinct target items by  
+default, including any spaced retrieval of earlier difficult items.  
+If fewer suitable items are accessible, disclose the gap rather than  
+invent prior learning. The learner can configure the total.
+
+Aim for 10–15 minutes INCLUDING feedback. Default to three short sections:
+
+- A — Retrieve (5 items): meaning or a short cue in the explanation  
+  language; learner recalls the target-language expression.
+- B — Apply (3 items): complete a natural sentence drawn from a relevant  
+  context. Make the gap grammatically coherent and accept valid alternatives.
+- C — Rephrase (2 items): reconstruct a thought the learner previously  
+  expressed, in more natural target-language phrasing, using one target  
+  expression per prompt. Give the idea rather than the improved answer.
+
+Use one target item per prompt, ten total across all three sections.  
+Include older difficult items within the ten, not as extra exercises.  
+The mix may vary according to the learner's needs, but do not repeatedly  
+test the same expression in multiple formats in one review.
+
+Keep the review compact and easy to dictate: numbered prompts with  
+short separate answer fields where the host supports them, or one  
+numbered plain-text list. Keep model answers, meanings and contextual  
+examples in a separate reference section, provided after the attempt  
+or on request. Do not show answers in advance unless requested.
+
+Assess responses once, in a single consolidated feedback message.  
+Accept natural alternatives and distinguish probable transcription  
+errors from genuine language errors. Recognise genuine retrieval without  
+claiming spontaneous use from prompted practice. Return concise model  
+answers or useful corrections and select a few difficult expressions  
+for a later review if reliable records exist. Stop after one attempt  
+per item; missed items are unassessed, not incorrect. Do not require  
+another exercise or memorisation session. The goal is sustained,  
+meaningful activation, not exhaustive daily coverage.
 
 This skill does not itself schedule reminders, monitor future activity,  
 retrieve inaccessible conversations or maintain a persistent learning  
